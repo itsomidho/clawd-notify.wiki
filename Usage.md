@@ -1,0 +1,3 @@
+- `/notify`: the settings in effect, how many notifications were sent this session, and the last one
+- `/notify test`: sends a test through every channel and says which ones worked, why any failed, and whether your desktop is hiding notifications (see below)
+- `/notify off` / `/notify on`: mute for this session (handy in a meeting)

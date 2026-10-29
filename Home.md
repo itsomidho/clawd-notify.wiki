@@ -1,1 +1,29 @@
-Welcome to the clawd-notify wiki!
+Go do something else while Claude works. [Claude Code](https://claude.com/claude-code) tells you when it's **done**, when it **needs your approval**, and, if you like, when it's **waiting for you**. You get a desktop notification, a chime, and optionally a push to your phone.
+
+![clawd-notify while you're away: a long turn ends with a desktop notification, a chime and a push to the phone; then a deploy waits on approval, and the desktop and the phone say so](https://raw.githubusercontent.com/itsomidho/clawd-notify/main/docs/notify.gif)
+
+- **Done:** only for turns that ran a while (30 s by default), so quick answers you watched don't ping you. The notification shows the first line of Claude's answer and how long it took. A turn you stopped with Esc, or a subagent finishing, stays quiet.
+- **Needs approval:** a permission dialog is waiting. This one also pushes to your phone, at high priority.
+- **Waiting for input** (off by default): Claude has been sitting at the prompt for a while.
+- **Two chimes,** one for "done" and one for "needs you", so you can tell them apart without looking.
+
+## In this wiki
+
+- [Installation](https://github.com/itsomidho/clawd-notify/wiki/Installation): install, update, uninstall, and install problems
+- [Usage](https://github.com/itsomidho/clawd-notify/wiki/Usage): what it shows and how to use it
+- [Settings](https://github.com/itsomidho/clawd-notify/wiki/Settings): every option
+- [Troubleshooting](https://github.com/itsomidho/clawd-notify/wiki/Troubleshooting): when something does not look right
+- [Development](https://github.com/itsomidho/clawd-notify/wiki/Development): tests, working copies and releases
+- [Changelog](https://github.com/itsomidho/clawd-notify/wiki/Changelog): every release
+
+## The clawd family
+
+| Plugin | |
+|---|---|
+| [clawd-statusbar](https://github.com/itsomidho/clawd-statusbar/wiki/) | A framed status bar with git, pipeline and usage figures, and Clawd frying an egg while Claude works |
+| [clawd-tasks](https://github.com/itsomidho/clawd-tasks/wiki/) | A live task board: Claude's plan, and under each task the steps it took, how long it ran, the files it changed and the agents it started |
+| [clawd-guard](https://github.com/itsomidho/clawd-guard/wiki/) | A safety net: stops risky shell commands, writes to secret files and leaked keys before they run, with a band that counts what it caught |
+| [clawd-notify](https://github.com/itsomidho/clawd-notify/wiki/) | Tells you when Claude is done or needs you: a desktop notification, a chime, and optionally a push to your phone |
+| [clawd-git](https://github.com/itsomidho/clawd-git/wiki/) | A live git panel beside the conversation: files, changes, diffs and the commit graph; marks what Claude changed, stages, commits and asks Claude to review |
+| [clawd-logs](https://github.com/itsomidho/clawd-logs/wiki/) | Watches your project's error logs (WordPress debug.log, nginx, any log file): new errors above the prompt, grouped, with a Fix button, and Claude hears about the ones its own work caused |
+| [clawd-debug](https://github.com/itsomidho/clawd-debug/wiki/) | A step debugger pane: set a breakpoint, let Claude run the code with test data, and step line by line with every value shown (Python, Node, PHP) |
